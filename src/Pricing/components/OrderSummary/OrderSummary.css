@@ -1,0 +1,244 @@
+
+.order-summary {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 22px;
+  width: 100%;
+  box-sizing: border-box;
+  height: fit-content;
+  font-family: "Inter", sans-serif;
+  color: var(--text-primary);
+}
+
+.summary-heading {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+
+.summary-section {
+  padding: 4px 0 16px;
+}
+
+.summary-label {
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  margin: 0 0 12px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.summary-row strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.summary-row small {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.billing-period {
+  color: var(--text-secondary);
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+.billing-period strong {
+  color: var(--text-primary);
+}
+
+.summary-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 12px 0 18px;
+}
+
+.addon-row {
+  font-size: 13px;
+}
+
+.empty-message {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.summary-prices {
+  padding: 0 0 4px;
+}
+
+.muted-row {
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.final-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 0 22px;
+}
+
+.final-total > strong {
+  font-size: 14px;
+}
+
+.final-total div {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.final-total div strong {
+  color: var(--primary);
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.final-total small {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.continue-button {
+  width: 100%;
+  border: none;
+  border-radius: 7px;
+  padding: 13px 12px;
+  background: var(--primary);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.2s;
+}
+
+.continue-button:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+.continue-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.continue-button span {
+  font-size: 19px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .order-summary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .order-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 0;
+    padding: 16px;
+    align-items: start;
+  }
+
+  /* Heading */
+  .summary-heading {
+    grid-column: 1 / -1;
+    font-size: 15px;
+    margin-bottom: 14px;
+  }
+
+  /* Selected Plan */
+  .summary-section:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  /* Selected Add-ons */
+  .summary-section:nth-of-type(2) {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  /* Dividers */
+  .summary-divider {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 8px 0 12px;
+  }
+
+  /* Price Details */
+  .summary-prices {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  /* Final Total */
+  .final-total {
+    grid-column: 1;
+    grid-row: 5;
+    margin: 8px 0 0;
+  }
+
+  .final-total div strong {
+    font-size: 21px;
+  }
+
+  /* Continue Button */
+  .continue-button {
+    grid-column: 2;
+    grid-row: 5;
+    align-self: end;
+    margin-top: 0;
+    padding: 11px 8px;
+    font-size: 11px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .order-summary {
+    display: block;
+    padding: 16px;
+  }
+
+  .summary-heading {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+
+  .summary-section {
+    padding: 4px 0 16px;
+  }
+
+  .summary-prices {
+    padding-bottom: 4px;
+  }
+
+  .final-total {
+    margin: 20px 0 22px;
+  }
+
+  .continue-button {
+    width: 100%;
+    padding: 13px 12px;
+    font-size: 13px;
+  }
+}

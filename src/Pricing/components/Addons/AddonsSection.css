@@ -1,0 +1,133 @@
+
+.addons-section {
+  width: 100%;
+  margin-top: 28px;
+}
+
+.addons-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.addons-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.addons-header span {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+/* Grid */
+.addons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+/* Addon Card */
+.addon-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  min-height: 90px;
+  padding: 14px;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.addon-card:hover {
+  border-color: var(--primary-border);
+}
+
+.addon-card.selected-addon {
+  background: var(--bg-card-selected);
+  border-color: var(--primary);
+}
+
+/* Checkbox */
+.addon-card input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  flex-shrink: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+/* Info */
+.addon-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.addon-info h3 {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 5px;
+}
+
+.addon-info p {
+  font-size: 11px;
+  line-height: 17px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Price */
+.addon-card strong {
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: color 0.2s ease;
+}
+
+.addon-card.selected-addon strong {
+  color: var(--primary);
+}
+
+.addon-card strong small {
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .addons-section {
+    margin-top: 22px;
+  }
+
+  .addons-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .addon-card {
+    min-height: 65px;
+    padding: 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .addons-section {
+    margin-top: 24px;
+  }
+
+  .addon-card {
+    min-height: 85px;
+    padding: 12px;
+  }
+}

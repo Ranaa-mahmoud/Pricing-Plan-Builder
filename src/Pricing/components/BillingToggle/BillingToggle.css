@@ -1,0 +1,44 @@
+
+.billing-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  gap: 2px;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  margin-bottom: 28px;
+}
+
+.billing-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: none;
+  border-radius: 5px;
+  padding: 7px 13px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.monthly-btn,
+.yearly-btn {
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.billing-btn.active {
+  background: var(--primary);
+  color: white;
+}
+
+.discount-badge {
+  background: white;
+  color: var(--primary);
+  font-size: 9px;
+  font-weight: 600;
+  padding: 2px 4px;
+  border-radius: 3px;
+}

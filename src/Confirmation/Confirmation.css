@@ -1,0 +1,247 @@
+
+.confirmation-page {
+  width: 100%;
+  max-width: 740px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 25px 20px 45px;
+  box-sizing: border-box;
+  color: var(--text-primary);
+  background: var(--bg-main);
+}
+
+/* Header */
+
+.confirmation-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.confirmation-header > span:first-child {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 30px;
+}
+
+.success-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--success-light);
+  color: var(--success);
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.confirmation-header h1 {
+  font-size: 27px;
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+
+.confirmation-header p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+  max-width: 490px;
+  margin: 0 auto 18px;
+}
+
+.confirmation-status {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: var(--primary-light);
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+/* Card */
+
+.confirmation-card {
+  width: 100%;
+  padding: 26px;
+  box-sizing: border-box;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+/* Labels */
+
+.section-label {
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  margin: 0 0 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* Plan */
+
+.confirmed-plan {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px;
+  border: 1px solid var(--primary-border);
+  border-radius: 8px;
+  background: var(--primary-light);
+}
+
+.confirmed-plan > div {
+  flex: 1;
+}
+
+.confirmed-plan strong {
+  font-size: 13px;
+}
+
+.confirmed-plan p {
+  margin: 5px 0 0;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+/* Divider */
+
+.confirmation-card hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 22px 0;
+}
+
+/* Rows */
+
+.confirmation-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 12px;
+}
+
+.confirmation-row strong {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Total */
+
+.confirmation-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.confirmation-total strong:first-child {
+  font-size: 14px;
+}
+
+.confirmation-total strong:last-child {
+  color: var(--primary);
+  font-size: 22px;
+}
+
+/* Actions */
+
+.confirmation-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.back-button,
+.download-button {
+  min-height: 42px;
+  padding: 0 18px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.back-button {
+  background: white;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.back-button:hover {
+  background: var(--primary-light);
+}
+
+.download-button {
+  background: var(--primary);
+  color: white;
+  border: 1px solid var(--primary);
+}
+
+.download-button:hover {
+  background: var(--primary-hover);
+}
+
+/* Empty */
+
+.confirmation-empty {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .confirmation-page {
+    max-width: 100%;
+    padding: 25px 24px 35px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .confirmation-page {
+    padding: 20px 14px 30px;
+  }
+
+  .confirmation-header h1 {
+    font-size: 22px;
+  }
+
+  .confirmation-header p {
+    font-size: 12px;
+  }
+
+  .confirmation-status {
+    font-size: 9px;
+  }
+
+  .confirmation-card {
+    padding: 17px;
+  }
+
+  .confirmed-plan {
+    padding: 13px;
+  }
+
+  .confirmation-actions {
+    flex-direction: column;
+  }
+
+  .back-button,
+  .download-button {
+    width: 100%;
+  }
+}
